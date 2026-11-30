@@ -127,25 +127,6 @@ const cls = (v) => (v > 0 ? 'pos-t' : v < 0 ? 'neg-t' : 'dim');
         </table>
       </article>
 
-      <article class="bot-card">
-        <div class="bot-head">
-          <div class="bot-name">NY Open &middot; ICT Model</div>
-          <div class="bot-when">retired</div>
-        </div>
-        <p class="bot-desc">
-          The original fair-value-gap model. A faster-exit version (stop &le; 60 pts, +0.5R target) looked strong in a
-          quick estimate, but replaying the live bot properly showed the quicker exits let it take a second, weaker
-          trade most days &mdash; so it lowered the evaluation pass rate and was dropped from best beta 3.
-        </p>
-        <table class="bot-stats">
-          <tr><td>Proper replay</td><td>149 trades &middot; 70% wins</td></tr>
-          <tr><td>Net (after costs)</td><td class="pos-t">+$3,203</td></tr>
-          <tr><td>Profit factor</td><td>1.15</td></tr>
-          <tr><td>Max drawdown</td><td class="neg-t">−$4,740</td></tr>
-          <tr><td>Eval pass with it</td><td>74&ndash;82% (vs 81% without)</td></tr>
-        </table>
-      </article>
-
     </div>
   </section>
 
@@ -202,7 +183,6 @@ const cls = (v) => (v > 0 ? 'pos-t' : v < 0 ? 'neg-t' : 'dim');
         <p>
           Scalper: <strong>85 of 86</strong> days identical (the one difference is a holiday quirk of the test feed).
           Asia with live volatility: <strong>45 of 45</strong> trades identical, including every position size.
-          The retired ICT bot matched 207 of 207 days &mdash; which is how its weakness was found.
         </p>
       </div>
     </div>
@@ -432,8 +412,8 @@ const cls = (v) => (v > 0 ? 'pos-t' : v < 0 ? 'neg-t' : 'dim');
   // Trades with a 'version' field come from best beta 3; the rest are the earlier bots (kept for the record).
   const RAW = 'https://raw.githubusercontent.com/stoic474-afk/Trading-portfolio/main/public/';
   const API = 'https://api.github.com/repos/stoic474-afk/Trading-portfolio/contents/public/archive';
-  const SOURCES = [['trades.json', 'NY ICT'], ['trades_scalp.json', 'Scalper'], ['trades_asia.json', 'Asia']];
-  const BOT_OF = { trades: 'NY ICT', trades_scalp: 'Scalper', trades_asia: 'Asia' };
+  const SOURCES = [['trades.json', 'Earlier main'], ['trades_scalp.json', 'Scalper'], ['trades_asia.json', 'Asia']];
+  const BOT_OF = { trades: 'Earlier main', trades_scalp: 'Scalper', trades_asia: 'Asia' };
   const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August',
                   'September', 'October', 'November', 'December'];
   const NOTE = 'padding:16px 0;text-align:center;font-family:-apple-system,\'Segoe UI\',sans-serif';

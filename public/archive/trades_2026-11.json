@@ -1,0 +1,85 @@
+{
+  "month": "November 2026",
+  "account": "NinjaTrader Sim101",
+  "trades": [
+    {
+      "date": "Nov 2",
+      "result": "flat",
+      "pnl": 645.0,
+      "note": "",
+      "pnl_paper": 643.5
+    },
+    {
+      "date": "Nov 6",
+      "result": "be",
+      "pnl": 0.0,
+      "note": "",
+      "pnl_paper": -1.0
+    },
+    {
+      "date": "Nov 6",
+      "result": "loss",
+      "pnl": -398.0,
+      "note": "",
+      "pnl_paper": -399.0
+    },
+    {
+      "date": "Nov 10",
+      "result": "loss",
+      "pnl": -404.0,
+      "note": "",
+      "pnl_paper": -409.0
+    },
+    {
+      "date": "Nov 10",
+      "result": "be",
+      "pnl": 0.0,
+      "note": "",
+      "pnl_paper": -1.0
+    },
+    {
+      "date": "Nov 16",
+      "result": "loss",
+      "pnl": -434.5,
+      "note": "",
+      "pnl_paper": -434.5
+    },
+    {
+      "date": "Nov 16",
+      "result": "flat",
+      "pnl": 388.0,
+      "note": "",
+      "pnl_paper": 387.5
+    },
+    {
+      "date": "Nov 18",
+      "result": "be",
+      "pnl": 0.0,
+      "note": "",
+      "pnl_paper": 0.0
+    },
+    {
+      "date": "Nov 18",
+      "result": "be",
+      "pnl": -435.0,
+      "note": "",
+      "pnl_paper": -438.5
+    },
+    {
+      "date": "Nov 19",
+      "result": "loss",
+      "pnl": -305.0,
+      "note": "",
+      "pnl_paper": -305.0
+    },
+    {
+      "date": "Nov 19",
+      "result": "win",
+      "pnl": 656.5,
+      "note": "",
+      "pnl_paper": 656.5
+    }
+  ],
+  "no_setup_days": [],
+  "updated": "2026-11-19T15:30:36Z"
+}

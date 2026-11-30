@@ -1,0 +1,43 @@
+{
+  "month": "November 2026",
+  "account": "Lucid LFE05096670580001",
+  "trades": [
+    {
+      "date": "Nov 2",
+      "result": "loss",
+      "pnl": -320.0,
+      "note": "",
+      "pnl_paper": -339.5
+    },
+    {
+      "date": "Nov 10",
+      "result": "win",
+      "pnl": 640.0,
+      "note": "",
+      "pnl_paper": 640.0
+    },
+    {
+      "date": "Nov 11",
+      "result": "loss",
+      "pnl": -330.0,
+      "note": "",
+      "pnl_paper": -330.0
+    },
+    {
+      "date": "Nov 16",
+      "result": "loss",
+      "pnl": -320.0,
+      "note": "",
+      "pnl_paper": -346.0
+    },
+    {
+      "date": "Nov 18",
+      "result": "win",
+      "pnl": 3180.0,
+      "note": "",
+      "pnl_paper": 3176.0
+    }
+  ],
+  "no_setup_days": [],
+  "updated": "2026-11-19T07:01:09Z"
+}

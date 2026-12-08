@@ -17,13 +17,13 @@ const cls = (v) => (v > 0 ? 'pos-t' : v < 0 ? 'neg-t' : 'dim');
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Nemesis Protocol</title>
-  <meta name="description" content="Best Beta 3: two automated MNQ futures bots — an opening-range scalper and an Asia-session OTE bot with volatility-scaled exits — on one NinjaTrader account, with live-bot replays on real data." />
+  <meta name="description" content="Best Beta 3: two automated MNQ futures bots — an opening-range scalper and an Asia-session OTE bot with volatility-scaled exits — live on a LucidPro 25K prop-firm evaluation through NinjaTrader, with live-bot replays on real data." />
   <meta property="og:title" content="Nemesis Protocol" />
-  <meta property="og:description" content="Best Beta 3: two automated MNQ futures bots on one NinjaTrader account, verified by replaying the live bots on real data." />
+  <meta property="og:description" content="Best Beta 3: two automated MNQ futures bots live on a LucidPro 25K prop-firm evaluation, verified by replaying the live bots on real data." />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Nemesis Protocol" />
-  <meta name="twitter:description" content="Best Beta 3: two automated MNQ futures bots on one NinjaTrader account, verified by replaying the live bots on real data." />
+  <meta name="twitter:description" content="Best Beta 3: two automated MNQ futures bots live on a LucidPro 25K prop-firm evaluation, verified by replaying the live bots on real data." />
 </head>
 <body>
 
@@ -33,13 +33,18 @@ const cls = (v) => (v > 0 ? 'pos-t' : v < 0 ? 'neg-t' : 'dim');
     <div class="hero-eyebrow">// project portfolio &middot; version: best beta 3</div>
     <h1 class="hero-title">Nemesis Protocol</h1>
     <p class="hero-sub">
-      Two automated trading bots on Micro E&#8209;mini Nasdaq futures, sharing one NinjaTrader account &mdash;
+      Two automated trading bots on Micro E&#8209;mini Nasdaq futures, sharing one prop-firm evaluation account &mdash;
       an opening-range scalper at the New York open and an overnight Asia-session bot whose stop and target
       scale with how much the market is moving. Built for prop-firm evaluations: a shared account guard
       stops the day at +$600 and never risks more than the room above the drawdown floor.
     </p>
+    <p class="hero-sub" style="margin-top:10px">
+      <strong>Live since Dec 8, 2026</strong> on a LucidPro 25K evaluation, traded through NinjaTrader 8:
+      $1,250 profit target, $1,000 end-of-day trailing drawdown, up to 20 micros, no consistency rule.
+    </p>
     <div class="badge-row">
       <span class="badge">Python 3.11</span>
+      <span class="badge">Live: LucidPro 25K eval</span>
       <span class="badge">NinjaTrader 8</span>
       <span class="badge">C# add-on bridge</span>
       <span class="badge">pandas</span>
@@ -203,10 +208,11 @@ const cls = (v) => (v > 0 ? 'pos-t' : v < 0 ? 'neg-t' : 'dim');
       </table>
       <div id="trades-archive"></div>
       <p style="font-size:11px;color:var(--muted);margin-top:12px;line-height:1.6">
-        All bots combined &middot; NinjaTrader paper account (Sim101) &middot; P&amp;L at real market prices
+        All bots combined &middot; LucidPro 25K evaluation account (since Dec 8, 2026) &middot; P&amp;L at real market prices
         &middot; <span id="trades-updated" style="opacity:.7"></span><br />
-        Best beta 3 started trading on Nov 30, 2026; trades above the marker are from the earlier versions
-        (the original three bots on the Lucid evaluation and Sim101). Each day&rsquo;s P&amp;L is the total across the
+        Best beta 3 started live trading on Dec 8, 2026 on a LucidPro 25K evaluation (it was paper-tested on NinjaTrader&rsquo;s
+        Sim101 account first). Trades above the marker are from the earlier versions: the original three bots on an earlier
+        Lucid 50K evaluation and on Sim101. Each day&rsquo;s P&amp;L is the total across the
         bots; Asia trades count toward the evening the session opened. Earlier months stay listed below the table.
       </p>
     </div>
@@ -357,7 +363,9 @@ const cls = (v) => (v > 0 ? 'pos-t' : v < 0 ? 'neg-t' : 'dim');
 
   <!-- ── FOOTER ── -->
   <footer class="doc-footer">
-    All live results are from simulated paper accounts; no real capital is at risk. Backtests cover Oct 1, 2025 &ndash;
+    Live trades since Dec 8, 2026 are on a LucidPro 25K evaluation &mdash; a prop-firm evaluation account traded with
+    simulated funds; earlier live results are from NinjaTrader&rsquo;s Sim101 paper account and an earlier Lucid evaluation.
+    No personal trading capital is at risk. Backtests cover Oct 1, 2025 &ndash;
     Nov 20, 2026 on real NinjaTrader front-month 1&#8209;minute MNQ data and include $1.50 per contract in costs. The rules
     were chosen on the same period, so live results should be expected to be lower. Past performance does not
     guarantee future results.

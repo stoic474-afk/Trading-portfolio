@@ -1,57 +1,17 @@
 {
-  "month": "November 2026",
-  "account": "Lucid LFE05096670580001",
+  "month": "December 2026",
+  "account": "Lucid LTE02588196440001",
   "trades": [
     {
-      "date": "Nov 2",
-      "result": "loss",
-      "pnl": -360.0,
-      "note": "",
-      "pnl_paper": -360.0
-    },
-    {
-      "date": "Nov 13",
-      "result": "be",
-      "pnl": 0.0,
-      "note": "",
-      "pnl_paper": 0.0
-    },
-    {
-      "date": "Nov 16",
+      "date": "Dec 14",
       "result": "win",
-      "pnl": 540.0,
+      "pnl": 250.0,
       "note": "",
-      "pnl_paper": 540.0
-    },
-    {
-      "date": "Nov 16",
-      "result": "be",
-      "pnl": 0.0,
-      "note": "",
-      "pnl_paper": 0.0
-    },
-    {
-      "date": "Nov 16",
-      "result": "loss",
-      "pnl": -411.0,
-      "note": "",
-      "pnl_paper": -411.0
-    },
-    {
-      "date": "Nov 18",
-      "result": "loss",
-      "pnl": -180.0,
-      "note": "",
-      "pnl_paper": -181.0
-    },
-    {
-      "date": "Nov 18",
-      "result": "loss",
-      "pnl": -180.0,
-      "note": "",
-      "pnl_paper": -180.5
+      "version": "Best beta 3",
+      "pnl_paper": 248.5
     }
   ],
   "no_setup_days": [],
-  "updated": "2026-11-18T15:07:02Z"
+  "version": "Best beta 3",
+  "updated": "2026-12-14T15:03:04Z"
 }

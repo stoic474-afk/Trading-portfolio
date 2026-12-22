@@ -73,9 +73,17 @@
       "note": "",
       "version": "Best beta 3",
       "pnl_paper": 248.5
+    },
+    {
+      "date": "Dec 22",
+      "result": "win",
+      "pnl": 250.0,
+      "note": "",
+      "version": "Best beta 3",
+      "pnl_paper": 248.0
     }
   ],
   "no_setup_days": [],
   "version": "Best beta 3",
-  "updated": "2026-12-22T15:55:47Z"
+  "updated": "2026-12-22T16:08:02Z"
 }

@@ -89,9 +89,17 @@
       "note": "",
       "version": "Best beta 3",
       "pnl_paper": -400.5
+    },
+    {
+      "date": "Dec 29",
+      "result": "loss",
+      "pnl": -400.0,
+      "note": "",
+      "version": "Best beta 3",
+      "pnl_paper": -400.0
     }
   ],
   "no_setup_days": [],
   "version": "Best beta 3",
-  "updated": "2026-12-28T15:22:32Z"
+  "updated": "2026-12-29T15:53:03Z"
 }
